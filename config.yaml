@@ -1,0 +1,205 @@
+# x-digest — Configuración de preferencias para el digest diario de X/Twitter
+# Edita este archivo para ajustar tus intereses
+
+# Timeline settings
+timeline:
+  tweet_count: 100        # Número de tweets a extraer del timeline
+  max_digest_items: 10    # Máximo de items en el resumen final
+  min_engagement_score: 0 # Score mínimo para incluir (0 = sin filtro)
+
+# Topic classification — qué incluir y qué excluir
+topics:
+  include:
+    - tech
+    - health
+    - business
+    - science
+    - startup
+    - crypto
+  exclude:
+    - politics
+    - celebrity
+    - sports
+
+# Keyword definitions for pre-filtering (case-insensitive, matches anywhere in text)
+keywords:
+  tech:
+    - ai
+    - llm
+    - artificial intelligence
+    - machine learning
+    - deep learning
+    - openai
+    - anthropic
+    - claude
+    - gpt
+    - chatgpt
+    - copilot
+    - agent
+    - automation
+    - startup
+    - saas
+    - software
+    - dev
+    - developer
+    - engineering
+    - code
+    - programming
+    - github
+    - git
+    - open source
+    - api
+    - cloud
+    - aws
+    - infrastructure
+    - deployment
+    - kubernetes
+    - docker
+    - database
+    - security
+    - privacy
+    - product
+    - launch
+    - funding
+    - vc
+    - venture capital
+    - ipo
+    - acquisition
+    - robótica
+    - robotics
+    - quantum
+    - chip
+    - semiconductor
+    - hardware
+    - nvidia
+    - apple
+    - google
+    - microsoft
+    - meta
+    - tesla
+
+  health:
+    - health
+    - salud
+    - fitness
+    - exercise
+    - workout
+    - nutrition
+    - diet
+    - sleep
+    - longevity
+    - biohacking
+    - meditation
+    - mental health
+    - neuroscience
+    - brain
+    - cognitive
+    - running
+    - gym
+    - supplements
+    - wellness
+    - well-being
+    - lifespan
+    - aging
+    - disease
+    - cancer research
+    - crispr
+    - genetics
+    - dna
+
+  business:
+    - stock market
+    - stocks
+    - investing
+    - trading
+    - finance
+    - economy
+    - inflation
+    - fed
+    - interest rates
+    - revenue
+    - earnings
+    - market cap
+    - valuation
+    - merger
+    - sp500
+    - nasdaq
+    - bitcoin
+    - ethereum
+    - crypto
+    - defi
+    - nft
+    - blockchain
+    - web3
+
+  science:
+    - research
+    - study
+    - paper
+    - science
+    - physics
+    - biology
+    - chemistry
+    - astronomy
+    - spacex
+    - nasa
+    - discovery
+    - breakthrough
+    - experiment
+    - peer-reviewed
+    - journal
+    - nature
+    - arxiv
+
+  politics:
+    - trump
+    - biden
+    - harris
+    - election
+    - congress
+    - senate
+    - democrat
+    - republican
+    - gop
+    - maga
+    - woke
+    - dei
+    - immigration
+    - border
+    - abortion
+    - gun
+    - second amendment
+    - ukraine
+    - russia
+    - putin
+    - zelensky
+    - gaza
+    - israel
+    - palestine
+    - war
+    - military
+    - protest
+    - activist
+    - policy
+    - legislation
+    - government
+    - supreme court
+
+  celebrity:
+    - kardashian
+    - taylor swift
+    - beyonce
+    - reality tv
+    - influencer drama
+    - viral video
+    - tiktok dance
+
+# Notification settings
+notification:
+  timezone: "Europe/Madrid"
+  delivery_time: "07:30"  # Hora de entrega (formato 24h)
+
+# xurl configuration
+xurl:
+  binary_path: "xurl"  # Path to xurl binary (uses PATH by default)
+  home_timeline_count: 100
